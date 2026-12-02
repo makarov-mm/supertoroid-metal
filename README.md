@@ -1,13 +1,14 @@
 # Supertoroid (Metal)
 
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/makarov-mm?style=flat&logo=github)](https://github.com/sponsors/makarov-mm)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![license MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+![Metal](https://img.shields.io/badge/Metal-000000?logo=apple&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)
+
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/makarov-mm?style=flat&logo=github)](https://github.com/sponsors/makarov-mm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/makarov-mm/)
 [![Threads](https://img.shields.io/badge/Threads-000000?logo=threads&logoColor=white)](https://www.threads.net/@m.m.makarov)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/m.m.makarov/)
-![Metal](https://img.shields.io/badge/Metal-000000?logo=apple&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white)
 
 A real-time GPU renderer for a **twisted supertoroid** — a torus whose circular
 cross-section is replaced by a *superellipse* and rotated (twisted) as it sweeps around the
@@ -131,7 +132,5 @@ SOFTWARE.
 
 ## Support
 
-If you found this project interesting or useful, you can support my work:
-
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/makarov-mm?style=flat&logo=github)](https://github.com/sponsors/makarov-mm)
+If you found this project interesting or useful, you can [support my work on GitHub Sponsors](https://github.com/sponsors/makarov-mm).
 
