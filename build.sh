@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
 #
-# build-metal.sh — compile the Metal supertoroid renderer and wrap it in a .app bundle.
+# build.sh — compile the Metal supertoroid renderer and wrap it in a .app bundle.
 #
 # Usage:
-#   ./build-metal.sh          # build build/SupertoroidMetal and build/SupertoroidMetal.app
-#   ./build-metal.sh --run    # build, then launch the app
+#   ./build.sh          # build build/SupertoroidMetal and build/SupertoroidMetal.app
+#   ./build.sh --run    # build, then launch the app
 #
-# Put this script next to supertoroid-metal.swift. Make it executable once:
-#   chmod +x build-metal.sh
+# Put this script next to main.swift. Make it executable once:
+#   chmod +x build.sh
 #
 set -euo pipefail
+cd "$(dirname "$0")"
 
 APP_NAME="SupertoroidMetal"
 BUNDLE_ID="com.nightmarez.supertoroid-metal"

@@ -70,15 +70,15 @@ Requires macOS with a Metal-capable GPU (macOS 10.13+) and the Swift toolchain
 Using the build script (also produces a `.app` bundle):
 
 ```bash
-chmod +x build-metal.sh
-./build-metal.sh          # build
-./build-metal.sh --run    # build and launch
+chmod +x build.sh
+./build.sh          # build
+./build.sh --run    # build and launch
 ```
 
 Or compile directly:
 
 ```bash
-swiftc supertoroid-metal.swift -o supertoroid-metal \
+swiftc main.swift -o supertoroid-metal \
        -framework Cocoa -framework Metal -framework MetalKit
 ./supertoroid-metal
 ```
